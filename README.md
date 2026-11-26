@@ -33,7 +33,7 @@
 
 I'm a **Doctor of Engineering** in robotics and AI (University of Bath) with peer-reviewed research in learning-based control for real-world robots. Six years of doctoral and postdoctoral research — including industry R&D embeds — followed by a move into full-time industry as a robotics and computer vision engineer.
 
-On the side I run **Eight Sprouts**, a small studio where I ship AI-native products and take on applied-AI consulting work. I'm most useful when a project crosses disciplines — where research rigour meets real-world engineering.
+I also run **[EIGT](https://eigt.cc)**, an applied R&D lab that builds simulation engines, and the models trained in them, for inspection and robotics. I'm most useful when a project crosses disciplines — where research rigour meets real-world engineering.
 
 <table>
 <tr>
@@ -59,9 +59,9 @@ Pipelines, services, hardware.
 
 #### 🚀 Builder
 
-Agentic systems, knowledge graphs,<br>
-conversational reasoning —<br>
-production-grade, on the Claude API.
+LLM pipelines, knowledge graphs,<br>
+simulation engines —<br>
+built and run in production.
 
 </td>
 </tr>
@@ -74,25 +74,35 @@ production-grade, on the Claude API.
 | Year | Venue | Paper |
 |------|-------|-------|
 | 2024 | IEEE/RSJ **IROS** · Abu Dhabi | [Reinforcement Learning of Dolly-in Filming Using a Ground-Based Robot](https://doi.org/10.1109/IROS58592.2024.10802717) |
-| 2025 | IEEE **RA-L** · *under review* | [Learning Dolly-in Filming from Demonstration Using a Ground-Based Robot](https://arxiv.org/abs/2509.00574) |
+| 2025 | IEEE **RA-L** · *in revision* | [Learning Dolly-in Filming from Demonstration Using a Ground-Based Robot](https://arxiv.org/abs/2509.00574) |
 
 ---
 
-### 🚧 What I'm building right now
+### 🛠 Selected work
 
-> Being upfront: this is a moment of transition. My postdoc wrapped in March, my industry role's remit shifted, and I've redirected momentum toward a set of projects that'll go public over the coming weeks. Here's what's in the pipeline.
+#### 📰 [`mehjo-case-study`](https://github.com/Philori22/mehjo-case-study)
 
-#### 🎥 `transformer-gimbal` &nbsp;·&nbsp; *in progress*
+An AI briefing service that processed ~4,000 articles a day into a knowledge graph and sent each reader a personal daily briefing. Ran in production with payments; now closed as a product. The case study covers the architecture, design decisions and what I'd change.
 
-Natural-language-conditioned cinematic camera control on a real gimbal platform — Sony A7C II + DJI Ronin RS4 + ROS 2. Started with CLIP / SigLIP embeddings as a lightweight grounding layer; now pivoting to a transformer-based policy after finding the embedding-only approach under-conditioned the action distribution. Writing up the lessons as I go.
+`FastAPI` · `PostgreSQL` · `LLM pipelines` · `Wikidata` · `Telegram`
 
-`ROS 2` · `PyTorch` · `Transformers` · `Sony SDK` · `Ronin SDK`
+#### 🔬 X-ray simulation engine · EIGT
 
-#### 📰 `eight-sprouts` &nbsp;·&nbsp; production AI systems
+A simulation engine that turns circuit-board designs into realistic, fully labelled x-ray images, used to train inspection detectors. Now testing on real scans. Private; see [eigt.cc](https://eigt.cc).
 
-Agentic services with graph-backed retrieval and conversational reasoning, built on a Python stack with the Claude API. First product launching 2026.
+`Simulation` · `Synthetic data` · `Object detection` · `Sim-to-real`
 
-`FastAPI` · `PostgreSQL` · `Neo4j` · `Claude API`
+#### 🏭 [`GNN-warehouse-congestion`](https://github.com/Philori22/GNN-warehouse-congestion) · *in progress*
+
+Predicting per-edge congestion in a simulated warehouse robot fleet with a graph neural network, then routing around it.
+
+`PyTorch Geometric` · `NetworkX` · `LightGBM`
+
+#### 🎥 [`Simple-Gimbal-Bullet`](https://github.com/Philori22/Simple-Gimbal-Bullet)
+
+A PyBullet gimbal environment for reinforcement learning, from my robotic camera-control research.
+
+`PyBullet` · `Gym` · `RL`
 
 ---
 
@@ -103,7 +113,7 @@ Machine Learning     PyTorch · PPO · GAIL · imitation learning · sim-to-real
 Vision & Language    CLIP / SigLIP embeddings · transformer policies · OpenCV
 Robotics             ROS 2 · Unity · PyBullet · Gazebo · gimbal & camera integration · sensor fusion
 Engineering          Python · C++ · FastAPI · PostgreSQL · Neo4j · Azure · Docker · Git · CI/CD
-Applied AI           Claude API · RAG · agentic workflows · knowledge graphs
+Applied AI           LLM APIs · RAG · agentic workflows · knowledge graphs
 ```
 
 ---
@@ -112,7 +122,7 @@ Applied AI           Claude API · RAG · agentic workflows · knowledge graphs
 
 - 📍 Based in **Bournemouth, UK** — open to collaboration.
 - 🤖 Especially interested in **robotics foundation models, VLA systems, and AI-native products**.
-- 🌱 Running Eight Sprouts on the side.
+- 🔬 Building [EIGT](https://eigt.cc) alongside my day job.
 - 🎹 Learning the piano. Slowly.
 
 ---
